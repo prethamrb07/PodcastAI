@@ -1,0 +1,23 @@
+# PodcastAI Assistant — Frontend
+
+## Planning
+- [/] Read API contract from Google Doc
+- [/] Create implementation plan
+- [ ] Get user approval on plan
+
+## Execution
+- [ ] Scaffold React + Vite project
+- [ ] Build design system (CSS variables, tokens, global styles)
+- [ ] Implement Auth pages (Login, Register)
+- [ ] Implement Dashboard / Session Management
+- [ ] Implement Live Session page (WebSocket, audio, transcript, suggestions)
+- [ ] Implement API service layer & WebSocket client
+- [ ] Implement routing & protected routes
+- [ ] Polish UI (animations, responsive design)
+
+## Verification
+- [ ] Run dev server and test in browser
+- [ ] Verify all pages render and route correctly
+- [ ] Verify auth flow (register/login UI)
+- [ ] Verify session creation/join UI
+- [ ] Verify live session page layout & controls
